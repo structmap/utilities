@@ -1,4 +1,4 @@
-(ns com.structmap.utilities.geohash
+(ns structmap.utilities.geohash
   (:require [clojure.set :as set]))
 
 ; GeoHash decode and encode library translated from Python script https://gist.github.com/yuribossa/294599

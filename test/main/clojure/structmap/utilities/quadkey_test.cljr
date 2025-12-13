@@ -1,6 +1,6 @@
-(ns com.structmap.utilities.quadkey-test
+(ns structmap.utilities.quadkey-test
   (:require [clojure.test :refer :all]
-            [com.structmap.utilities.quadkey :refer :all]
+            [structmap.utilities.quadkey :refer :all]
             [clojure.test.check :as tc]
             [clojure.test.check.generators :as gen]
             [clojure.test.check.properties :as prop]

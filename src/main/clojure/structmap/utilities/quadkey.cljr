@@ -1,4 +1,4 @@
-(ns com.structmap.utilities.quadkey
+(ns structmap.utilities.quadkey
   (:use clojure.repl clojure.pprint)
   (:require [clojure.clr.io :as io]
             [clojure.math :as math]

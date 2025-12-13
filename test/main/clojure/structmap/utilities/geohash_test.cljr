@@ -1,6 +1,6 @@
-(ns com.structmap.utilities.geohash-test
+(ns structmap.utilities.geohash-test
   (:require [clojure.test :refer :all]
-            [com.structmap.utilities.geohash :refer :all]
+            [structmap.utilities.geohash :refer :all]
             [clojure.test.check :as tc]
             [clojure.test.check.generators :as gen]
             [clojure.test.check.properties :as prop]
